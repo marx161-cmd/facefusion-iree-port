@@ -1,0 +1,4 @@
+iree-base-runtime
+numpy
+onnx
+onnx-graphsurgeon
